@@ -18,7 +18,7 @@ def replace_writing(content, marker, chunk, inline=False):
 
 
 def fetch_writing():
-    entries = feedparser.parse('https://alexsnow348.github.io/atom')['entries']
+    entries = feedparser.parse('https://blog.alexsnowschool.org/atom.xml')['entries']
     top5_entries = entries[:5]
     entry_count = len(entries)
     return [
