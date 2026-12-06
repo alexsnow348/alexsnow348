@@ -10,7 +10,7 @@
 
 <!-- writing ends -->
 
-View the archives (<!-- writing_count starts -->0<!-- writing_count ends --> posts) @ [alexsnow348.github.io](https://alexsnow348.github.io/blog/).
+View the archives (<!-- writing_count starts -->0<!-- writing_count ends --> posts) @ [blog.alexsnowschool.org](https://blog.alexsnowschool.org/).
 
 
 [![Linkedin: Wut Hmone Hnin Hlaing @ Alex Snow](https://img.shields.io/badge/-AlexSnow-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/wuthmonehninhlaing/)](https://www.linkedin.com/in/wuthmonehninhlaing/)
